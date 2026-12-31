@@ -1,0 +1,19 @@
+{
+  "main": {
+    "scenes": 5,
+    "counts": {"G":30, "N":20, "V":20, "L":10, "A":20},
+    "per_group": {"G":6, "N":4, "V":4, "L":2, "A":4},
+    "occlusions": [
+      {"variant":"occlusion_light", "side":"left"},
+      {"variant":"occlusion_heavy", "side":"right"},
+      {"variant":"occlusion_heavy", "side":"left"},
+      {"variant":"occlusion_light", "side":"right"}
+    ]
+  },
+  "pilot": {
+    "scenes": 2,
+    "counts": {"G":2, "N":1, "V":2, "L":1, "A":1},
+    "per_group": {"G":1, "N":1, "V":2, "L":1, "A":1},
+    "occlusions": [{"variant":"occlusion_light", "side":"left"}]
+  }
+}

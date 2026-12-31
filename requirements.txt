@@ -1,0 +1,11 @@
+# Python 3.12. CUDA 12.6 构建的安装顺序见 README。
+numpy==2.5.5
+opencv-python==4.13.0.92
+pillow==13.0.0
+matplotlib==3.11.2
+psutil==7.2.2
+scikit-learn==1.10.0
+threadpoolctl==3.8.0
+torch==2.14.1
+torchvision==0.29.1
+transformers==5.27.1

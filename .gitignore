@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+
+# 本地依赖、密钥和环境配置
+.runtime/
+.env
+.env.*
+!.env.example
+*.local
+environment.txt
+
+# IDE 与编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 日志与临时文件
+*.log
+tmp/
+*.tmp
+*.bak
+~$*
+
+# 原始数据（原片、清单、质检图和特征缓存）
+datasets/*
+!datasets/README.md
+
+# 图片和相机原片（避免大体积图像被误提交）
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.bmp
+*.tif
+*.tiff
+*.gif
+*.dng
+*.raw
+*.cr2
+*.nef
+*.arw
+
+# 模型和权重
+models/*
+!models/README.md
+*.npz
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.ckpt
+*.h5
+
+# 运行结果、导出产物和本地工具
+results/*
+!results/工程验证.md
+output/
+ppt_build/
+.dsh-plugins/
+scripts/程序/
+*.zip
+
+# 报告及关联 Markdown（保留 README 等说明文档）
+report.md
+report_*.md
+综合实验实施方案.md
